@@ -9,7 +9,9 @@
 Data: string a ser exibida
 
 Style: estilo do texto
+
 Textalign: alinhamento do texto
+
 Maxlines: número maximo de linhas
 
 * Exemplo:
