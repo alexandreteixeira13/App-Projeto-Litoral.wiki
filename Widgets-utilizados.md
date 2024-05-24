@@ -39,3 +39,35 @@ Fit: como a imagem se ajusta ao espaço disponivel
 image:networkimage('https://www.infraestruturameioambiente.sp.gov.br/wp-content/uploads/sites/233/2018/05/Mapa_Risco_Erosao_Costeira-2017.jpg'),
 fit: boxfit.cover,
 )`
+
+## Icon:
+
+ * Função: Material de decoração
+
+* Parametros:
+
+icon: icon a ser exibido
+
+color: cor do icone
+
+* Exemplo:
+
+`icon(
+icon.star,
+color:colors:red,)`
+
+
+## Appbar:
+
+ * Função: Um container que carrega conteudo no topo da tela
+
+* Parametros:
+
+Title: primeiro widget apresentado na appbar
+
+
+* Exemplo:
+
+`appbar(
+Title: text('Appbar'),
+)`
