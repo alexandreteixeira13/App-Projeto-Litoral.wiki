@@ -1,0 +1,1 @@
+ Função dos widgets apresentados na [página de telas do APP ](https://github.com/alexandreteixeira13/App-Projeto-Litoral/wiki/Telas-do-aplicativo)
