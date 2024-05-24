@@ -100,9 +100,9 @@ Decoration: Bordas, sombras e outros efeitos
   ),
 )`
 
-## Appbar:
+## Navigation bar:
 
- * Função: Um container que carrega conteudo no topo da tela
+ * Função: Widget usado para criar uma barra de navegação na parte inferior da tela
 
 * Parametros:
 
@@ -126,3 +126,43 @@ destinations: lista de destinations (normalmente NavigationDestination) que defi
           ),
          ],
         )`
+
+## Stack:
+
+ * Função: é utilizado para posicionar e sobrepor elementos na interface do usuário com flexibilidade e precisão.
+
+* Parametros:
+
+children: lista obrigatiria de widgets que serão posicionados dentro do Stack. A ordem dos widgets na lista define a ordem de sobreposição, com o primeiro widget na lista ficando na base e o último no topo.
+
+fit: como os Widgets filhos devem se adaptar ao espaço disponivel.
+
+* Exemplo:
+
+`Stack(
+  children: <Widget>[
+    Container(
+      width: 100,
+      height: 100,
+      color: Colors.red,
+    ),
+    const Text('APP GIT'),
+  ]
+ )`
+
+## Scaffold:
+
+ * Função: Estrutura basica para a tela do aplicativo
+
+* Parametros:
+
+body: Conteúdo da tela.
+
+* Exemplo:
+
+`scaffold(
+appbar: appbar(title: text(`appbar')),
+body: center(
+             child: const Text('conteudos da tela'),
+),
+)
