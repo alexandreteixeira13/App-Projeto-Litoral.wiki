@@ -11,4 +11,5 @@
 
 [https://www.infraestruturameioambiente.sp.gov.br/institutogeologico/2012/03/mapa-de-risco-a-erosao-costeira-no-litoral-paulista/](https://www.infraestruturameioambiente.sp.gov.br/institutogeologico/2012/03/mapa-de-risco-a-erosao-costeira-no-litoral-paulista/)
 
-[Livro: Panorama da erosão costeira no Brasil](https://www.researchgate.net/profile/Admilson-Torres/publication/329171017_PANORAMA_DA_EROSAO_COSTEIRA_NO_BRASIL_Amapa_ISBN_978-85-7738-394-8_on_line/links/5bf9c88d299bf1a0203139f5/PANORAMA-DA-EROSAO-COSTEIRA-NO-BRASIL-Amapa-ISBN-978-85-7738-394-8-on-line.pdf)
+
+[PanoramaErosaoCosteira_Amapa.pdf](https://github.com/alexandreteixeira13/App-Projeto-Litoral/files/15440135/PanoramaErosaoCosteira_Amapa.pdf)
