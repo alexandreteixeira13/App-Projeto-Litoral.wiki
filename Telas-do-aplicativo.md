@@ -32,5 +32,5 @@ Entra na tela ao pressionar o icone de "localização" da NavigationBar:
 
 
 
-
+# Widgets na [página de widgets](https://github.com/alexandreteixeira13/App-Projeto-Litoral/wiki/Widgets-utilizados)
 
