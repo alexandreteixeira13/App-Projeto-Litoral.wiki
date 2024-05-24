@@ -99,3 +99,30 @@ Decoration: Bordas, sombras e outros efeitos
     borderRadius: BorderRadius.circular(10),
   ),
 )`
+
+## Appbar:
+
+ * Função: Um container que carrega conteudo no topo da tela
+
+* Parametros:
+
+onDestinationSelected: Função chamada quando o usuário seleciona um item da barra de navegação.
+
+destinations: lista de destinations (normalmente NavigationDestination) que define os itens dessa NavigationBar
+
+
+* Exemplo:
+
+`NavigationBar(
+        onDestinationSelected: (int index) {
+          setState(() {
+            currentPageIndex = index;
+          });
+        },
+        destinations: const <Widget>[
+          NavigationDestination(
+            icon: Icon(Icons.home_outlined),
+            label: 'Home',
+          ),
+         ],
+        )`
