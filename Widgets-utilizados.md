@@ -71,3 +71,31 @@ Title: primeiro widget apresentado na appbar
 `appbar(
 Title: text('Appbar'),
 )`
+
+## Container:
+
+ * Função: Contém outros widgets
+
+* Parametros:
+
+Child: widget a ser contindo
+
+Color: cor de fundo
+
+Padding: Espaço interno
+
+Margin: Espaço externo
+
+Decoration: Bordas, sombras e outros efeitos
+
+* Exemplo:
+
+`Container(
+  child: Text('Exemplo de Container'),
+  color: Colors.amber,
+  padding: Const EdgeInsets.all(10),
+  margin: Const EdgeInsets.only(top: 15),
+  decoration: BoxDecoration(
+    borderRadius: BorderRadius.circular(10),
+  ),
+)`
