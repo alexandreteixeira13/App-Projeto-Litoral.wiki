@@ -1,6 +1,7 @@
 # Cidades com maior erosão:
 
 ![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/697f0a76-86b5-4a95-ae98-0695b95f1cbc)
+
 Entra na tela por padrão e também ao pressionar o icone de "home" da NavigationBar:
 ![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/513ea114-271f-4fe5-a787-0e0968545467)
 
