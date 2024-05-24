@@ -1,6 +1,6 @@
 # Cidades com maior erosão:
 
-![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/697f0a76-86b5-4a95-ae98-0695b95f1cbc)
+![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/a086f436-31b9-4367-b47b-e3e0b84c7f62)
 
 Na tela possui: Lista das cidades com maior erosão costeira, da com maior taxa para menor taxa.
 
