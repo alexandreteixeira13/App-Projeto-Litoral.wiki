@@ -20,3 +20,19 @@ Maxlines: número maximo de linhas
     fontSize: 20.0
   ),
 )`
+
+## Image:
+
+ * Função: Exibe uma imagem
+
+* Parametros:
+
+Image: objeto do tipo imageprovider
+Fit: como a imagem se ajusta ao espaço disponivel
+
+* Exemplo:
+
+`Image(
+image:networkimage('https://www.infraestruturameioambiente.sp.gov.br/wp-content/uploads/sites/233/2018/05/Mapa_Risco_Erosao_Costeira-2017.jpg'),
+fit: boxfit.cover,
+)`
