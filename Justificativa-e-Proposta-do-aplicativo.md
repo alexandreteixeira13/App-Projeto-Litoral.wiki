@@ -4,7 +4,7 @@
 
 ###  Mais da metade do litoral brasileiro é afetada por esses problemas, que são, em sua grande maioria, antrópicos. Pensando nessa adversidade, criamos o aplicativo CLSP (Cuide-se Litoral de São Paulo) com o intuito de auxiliar turistas e moradores do litoral paulista contra o risco de erosão costeira que pode se tornar uma catástrofe e causar milhares de vítimas. 
 
-### O CLSP é um aplicativo informativo sobre regiões do litoral e seus riscos de erosão costeira. Ele fornece informações de vários lugares no litoral com risco de erosão costeira e classifica o risco destas regiões e fornece mais informações aos turistas/moradores de como evitá-la, sinais que devem ser percebidos e o que fazer caso ocorra. 
+### O CLSP é um aplicativo informativo sobre regiões do litoral e seus riscos de erosão costeira. Ele fornece uma lista das cidades do litoral de São Paulo que mais tem risco de erosão costeira, sinais que devem ser percebidos e o que fazer caso ocorra.
 ![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/247eea66-737c-450a-adba-23ffceb9fd98)
 
 # Fonte: 
