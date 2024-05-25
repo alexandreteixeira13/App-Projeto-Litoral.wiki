@@ -161,8 +161,8 @@ body: Conteúdo da tela.
 * Exemplo:
 
 `scaffold(
-appbar: appbar(title: text(`appbar')),
+appbar: appbar(title: text('appbar')),
 body: center(
              child: const Text('conteudos da tela'),
 ),
-)
+)`
