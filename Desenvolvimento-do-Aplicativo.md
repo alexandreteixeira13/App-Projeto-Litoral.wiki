@@ -5,3 +5,26 @@ Para começar o desenvolvimento, utilizamos o comando a baixo na barra de comand
 Após isso, selecionamos "Empty Application"
 
 ![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/db31b226-8825-4ee7-a579-e13c7b199a45)
+
+
+# Main.dart
+
+
+Em seguida, na pagina "Main.dart" é primeiro importado as dependências que serão necessárias na pagina
+
+![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/bc46e988-33fb-4376-bc62-2e0a93f31618)
+
+Após isso buildamos o app como stateful:
+
+![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/60f0c7fd-b126-4d62-9b3e-62ecc609c6ce)
+
+com isso construímos a NavBar e a app bar:
+
+![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/dc820fea-dc1d-407a-960a-7443aeda281c)
+
+![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/2d486703-2a76-4a36-a5da-b42d9b994753)
+
+
+Neste app, o "body" puxa um indexedStack que puxa o index dos botoes da NavigationBar e com isso constroi o body com a classe que é indicada:
+
+![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/b5b01d46-1062-46e8-965a-344678901088)
