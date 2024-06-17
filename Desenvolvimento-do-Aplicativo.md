@@ -81,4 +81,6 @@ Tela não solicitada, sendo colocada nela apenas um Text, que está escrito "EM 
 
 ![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/41a1878e-e9f4-4f28-913f-0af730aa4488)
 
+# Links:
 
+[Telas do aplicativo e caminho de navegação - produto minimo](https://github.com/alexandreteixeira13/App-Projeto-Litoral/wiki/Telas-do-aplicativo-e-caminho-de-navegação-‐-produto-minimo)
