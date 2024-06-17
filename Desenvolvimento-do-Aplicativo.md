@@ -67,3 +67,18 @@ Em seguida iremos criar um SingleChildScrollView para que possa ser scrollado ca
 
 Nessa tela apenas o mapa de risco foi alterado, colocando um que tenha maior facilidade de se identificar as áreas de risco.
 
+
+# Signs.dart
+
+Tela não solicitada, sendo colocada nela apenas um Text, que está escrito "EM PRODUÇÃO"
+
+![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/5d7cefe9-b91c-4169-8f69-e99625208359)
+
+
+# Care.dart
+
+Tela não solicitada, sendo colocada nela apenas um Text, que está escrito "EM PRODUÇÃO"
+
+![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/41a1878e-e9f4-4f28-913f-0af730aa4488)
+
+
