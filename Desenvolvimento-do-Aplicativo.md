@@ -31,7 +31,8 @@ Neste app, o "body" puxa um indexedStack que puxa o index dos botoes da Navigati
 
 
 
-#Home.dart
+
+# Home.dart
 
 Nessa tela, iremos criar a classe "HomePage" com stateful e inicar a construção da tela que será invocada no 'body' da MainApp. Nessa parte também, criamos as variaveis 'altura' e 'largura' que pegam o tamanho da tela do dispositivo em que a aplicação esta sendo executada
 
@@ -43,10 +44,26 @@ Então, retornamos um singleChildScrollView para que seja possivel scrollar a te
 
 ![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/649007bc-0601-441b-b793-065d904a0c3b)
 
+(o processo acima se repete para as 3 imagens que existem nessa tela)
+
+## Alterações
+
 nesta parte, houve mudanças em relação ao protótipo, como por exemplo, a não utilização do widget 'Stack' para colocar o texto por cima da imagem, neste caso usamos apenas um container que tem um texto no centro dele a imagem dentro de uma BoxDecoration.
 
 Outra adição/alteração, foi na declaração do nível de risco, onde agora é utilizado um Row dentro de um Container para o texto consiga ter as duas cores como indicado no protótipo e para que fique alinhado com a imagem acima
 
 
+# Map.dart
 
+Nessa tela, iremos criar a classe "MapPage" com stateful e assim como na Home.dart, ela irá inicar a construção da tela que será invocada no 'body' da MainApp. Nessa parte também, criamos as variaveis 'altura' e 'largura' que pegam o tamanho da tela do dispositivo em que a aplicação esta sendo executada:
+
+![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/f6d795a4-b432-49ad-951a-47c445784f27)
+
+Em seguida iremos criar um SingleChildScrollView para que possa ser scrollado caso o tamanho dos elementos acabe sendo maior que o tamanho da tela do celular. Dentro desse SingleChildScrollView é feito um Text com o titulo, um container com outro Text dentro e por fim, um ultimo container com bordas que dentro dele possui a imagem do mapa com as principais áreas risco:
+
+![image](https://github.com/alexandreteixeira13/App-Projeto-Litoral/assets/131816895/8210c1bd-60d6-490a-ac15-87151d463439)
+
+## Alterações:
+
+Nessa tela apenas o mapa de risco foi alterado, colocando um que tenha maior facilidade de se identificar as áreas de risco.
 
